@@ -1,4 +1,4 @@
-**Getting to the JavaScript file **
+**Getting to the JavaScript file**
 
 
 This will keep things clear in our hands if multiple people are working on the project, It makes things simpler. Usually a website has many pages, and they can all share the same JavaScript files if needed.
