@@ -1,4 +1,4 @@
-_# Front end includes HTML, CSS,and JavaScript.__
+# Front end includes HTML, CSS,and JavaScript.
 Here one CSS frameworks that can be used on the front end or a web app:
 * Bootstrap: A popular CSS framework used for web apps
 
